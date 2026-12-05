@@ -1,0 +1,58 @@
+{
+  "certificate_id": "C03",
+  "payload": {
+    "configs": [
+      {
+        "12_L4": 60,
+        "L4": 5,
+        "config": "five_line_10",
+        "density_ratio": {
+          "den": 3,
+          "num": 2
+        },
+        "max_ray_deg4": 2,
+        "n": 10,
+        "n_mul_n_minus_1": 90
+      },
+      {
+        "12_L4": 120,
+        "L4": 10,
+        "config": "grid_4x4",
+        "density_ratio": {
+          "den": 2,
+          "num": 1
+        },
+        "max_ray_deg4": 3,
+        "n": 16,
+        "n_mul_n_minus_1": 240
+      },
+      {
+        "12_L4": 180,
+        "L4": 15,
+        "config": "grid_5x5md",
+        "density_ratio": {
+          "den": 19,
+          "num": 9
+        },
+        "max_ray_deg4": 4,
+        "n": 20,
+        "n_mul_n_minus_1": 380
+      },
+      {
+        "12_L4": 912,
+        "L4": 76,
+        "config": "proj_cube4_64",
+        "density_ratio": {
+          "den": 84,
+          "num": 19
+        },
+        "max_ray_deg4": 7,
+        "n": 64,
+        "n_mul_n_minus_1": 4032
+      }
+    ]
+  },
+  "sha256": "9f5f10cc040d1b8ae726d3259b439bad7f981a02e42af5e6e5d229aa9523ee56",
+  "summary": "Verified 12*L4 <= n*(n-1) and 3*deg4(q) <= n-1 across all Z^2 certified configurations.",
+  "title": "Pair-Counting Ceiling and Ray Multiplicity Bounds"
+}

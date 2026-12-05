@@ -1,0 +1,12 @@
+{
+  "certificate_id": "C14",
+  "payload": {
+    "circle_max_collinear": 2,
+    "circle_pts": 24,
+    "parabola_max_collinear": 2,
+    "parabola_pts": 25
+  },
+  "sha256": "12b69048d3e658f8db76f9d47ba97e84a131b143d2dc0cd1e70ed63c39fcd37a",
+  "summary": "Verified 25-point parabola y=x^2 and 24-point circle x^2+y^2=325 satisfy max_collinear=2 strictly.",
+  "title": "Strict Non-Collinearity of Conic Lattice Sections"
+}

@@ -1,0 +1,18 @@
+{
+  "certificate_id": "C16",
+  "payload": {
+    "lean_config4x4": {
+      "L4": 10,
+      "max_collinear": 4,
+      "n": 16
+    },
+    "lean_config5x5md": {
+      "L4": 15,
+      "max_collinear": 4,
+      "n": 20
+    }
+  },
+  "sha256": "927abf14be9f45d3907fa212f3bf47cb7bf5555dc950b78fa81329dc4aa6cb3b",
+  "summary": "Confirmed 100% agreement with Lean 4.36.0 decide proofs on config4x4 (16, 10) and config5x5MinusDiag (20, 15).",
+  "title": "Cross-Validation With Lean 4.36 Ground Witnesses"
+}

@@ -1,0 +1,15 @@
+{
+  "certificate_id": "C11",
+  "payload": {
+    "pg23_lines": 13,
+    "pg23_points": 13,
+    "points_per_line": 4,
+    "saturation_ratio": {
+      "den": 1,
+      "num": 1
+    }
+  },
+  "sha256": "4f53752badb60cb34610920e528eaba2f8afe1d14a1f6dd4cc809cdd88a81049",
+  "summary": "Verified PG(2,3) over F_3 achieves 100% saturation 12*L4 = n*(n-1) = 156, unattainable in Z^2.",
+  "title": "PG(2,3) Projective Saturation vs Euclidean Defect"
+}

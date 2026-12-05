@@ -1,0 +1,103 @@
+{
+  "certificate_count": 16,
+  "certificates": [
+    {
+      "certificate_id": "C01",
+      "file": "C01.json",
+      "sha256": "be7a98159ab82b01ed9655b141bd8a3c340eb0edf6ee010cb93c5b8a7b3ff228",
+      "title": "Exact Z^2 Determinant Collinearity Transitivity"
+    },
+    {
+      "certificate_id": "C02",
+      "file": "C02.json",
+      "sha256": "5fa4a908117fbafbed545945a37d2d2a012283bc3c5946654ab71afd1043d9be",
+      "title": "Cubic Bezout Non-4-Collinearity Theorem"
+    },
+    {
+      "certificate_id": "C03",
+      "file": "C03.json",
+      "sha256": "9f5f10cc040d1b8ae726d3259b439bad7f981a02e42af5e6e5d229aa9523ee56",
+      "title": "Pair-Counting Ceiling and Ray Multiplicity Bounds"
+    },
+    {
+      "certificate_id": "C04",
+      "file": "C04.json",
+      "sha256": "606ff9a6b297a30b1190b20e9cc355d233297d14dbf93e4813e91b9c79088a88",
+      "title": "Complete 5-Line Arrangement (n=10, L4=5)"
+    },
+    {
+      "certificate_id": "C05",
+      "file": "C05.json",
+      "sha256": "0c00e4c7388abce4f1f23ff1008b87811eb3bfbfe552303435b8887485b0a1bd",
+      "title": "4x4 Integer Grid Configuration (n=16, L4=10)"
+    },
+    {
+      "certificate_id": "C06",
+      "file": "C06.json",
+      "sha256": "2e1cd1cbcb97186ddcf9c9c485efd84d4a23ab56fac3e971b5aa4f1418f16683",
+      "title": "5x5 Minus Diagonal Configuration (n=20, L4=15)"
+    },
+    {
+      "certificate_id": "C07",
+      "file": "C07.json",
+      "sha256": "cd860eee8561f647d0aae860d3f7d19a6757393c6848f8461a1312cf4526c63e",
+      "title": "3D Cube {0,1,2,3}^3 Faithful Z^2 Projection (n=64)"
+    },
+    {
+      "certificate_id": "C08",
+      "file": "C08.json",
+      "sha256": "2ab90375e2e2bd92bee9ce91daf45d063efeba73fa83a64bce3a0c4486f14461",
+      "title": "Strict Convexity of Projected Z^3 Sphere x^2+y^2+z^2=14"
+    },
+    {
+      "certificate_id": "C09",
+      "file": "C09.json",
+      "sha256": "8494ccfc8cd21694979f9656cf6f2cce668ac20da162efbcc99aaf9b91a59fb2",
+      "title": "Modular Removal Subgrid Sweep on 5x5 Lattice"
+    },
+    {
+      "certificate_id": "C10",
+      "file": "C10.json",
+      "sha256": "db07825a2daed35d7cf8cc8cbf44d163f24396cee7fd4ad19c0acc92224f8992",
+      "title": "Constructive Cauchy-Schwarz and C4-Free Incidence Audit"
+    },
+    {
+      "certificate_id": "C11",
+      "file": "C11.json",
+      "sha256": "4f53752badb60cb34610920e528eaba2f8afe1d14a1f6dd4cc809cdd88a81049",
+      "title": "PG(2,3) Projective Saturation vs Euclidean Defect"
+    },
+    {
+      "certificate_id": "C12",
+      "file": "C12.json",
+      "sha256": "dcd75dfa39bbc3b1b875a55876316571a359b50c2595c3fc8377eab6c32d9ad9",
+      "title": "Exact Quadratic-Ceiling Occupancy Trajectory Across Dimensions"
+    },
+    {
+      "certificate_id": "C13",
+      "file": "C13.json",
+      "sha256": "efecc7c85a5ef39bedde6656b5aac3954ecde3ae762110482664b433c3de099a",
+      "title": "Vertex Four-Line Star Degree Bundles (Erdos101.R1.H1)"
+    },
+    {
+      "certificate_id": "C14",
+      "file": "C14.json",
+      "sha256": "12b69048d3e658f8db76f9d47ba97e84a131b143d2dc0cd1e70ed63c39fcd37a",
+      "title": "Strict Non-Collinearity of Conic Lattice Sections"
+    },
+    {
+      "certificate_id": "C15",
+      "file": "C15.json",
+      "sha256": "556046b0a4c6da28f58eed7056d13364cbcaf0562fea0280b4ff6ba4e670beac",
+      "title": "Ordinary Line Count Check Against Green-Tao Threshold"
+    },
+    {
+      "certificate_id": "C16",
+      "file": "C16.json",
+      "sha256": "927abf14be9f45d3907fa212f3bf47cb7bf5555dc950b78fa81329dc4aa6cb3b",
+      "title": "Cross-Validation With Lean 4.36 Ground Witnesses"
+    }
+  ],
+  "exact_arithmetic": "pure-int-and-Fraction-zero-float",
+  "project": "erdos-101-four-collinear-barriers"
+}

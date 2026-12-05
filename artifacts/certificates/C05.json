@@ -1,0 +1,12 @@
+{
+  "certificate_id": "C05",
+  "payload": {
+    "L2": 48,
+    "L3": 4,
+    "L4": 10,
+    "n": 16
+  },
+  "sha256": "0c00e4c7388abce4f1f23ff1008b87811eb3bfbfe552303435b8887485b0a1bd",
+  "summary": "Verified 4x4 lattice: 16 points, 10 four-point lines, 4 three-point lines, 48 ordinary lines.",
+  "title": "4x4 Integer Grid Configuration (n=16, L4=10)"
+}

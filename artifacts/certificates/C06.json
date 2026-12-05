@@ -1,0 +1,12 @@
+{
+  "certificate_id": "C06",
+  "payload": {
+    "L2": 82,
+    "L3": 6,
+    "L4": 15,
+    "n": 20
+  },
+  "sha256": "2e1cd1cbcb97186ddcf9c9c485efd84d4a23ab56fac3e971b5aa4f1418f16683",
+  "summary": "Verified 5x5 \\ Diag: 20 points, 15 four-point lines, 6 three-point lines, 82 ordinary lines.",
+  "title": "5x5 Minus Diagonal Configuration (n=20, L4=15)"
+}

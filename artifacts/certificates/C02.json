@@ -1,0 +1,13 @@
+{
+  "certificate_id": "C02",
+  "payload": {
+    "elliptic_L3": 8,
+    "elliptic_L4": 0,
+    "elliptic_curve": "y^2 = x^3 + 17",
+    "elliptic_max_collinear": 3,
+    "integer_points_checked": 12
+  },
+  "sha256": "5fa4a908117fbafbed545945a37d2d2a012283bc3c5946654ab71afd1043d9be",
+  "summary": "Confirmed integer cubics have <= 3 roots unless identically zero, and verified y^2=x^3+17 has L4=0.",
+  "title": "Cubic Bezout Non-4-Collinearity Theorem"
+}

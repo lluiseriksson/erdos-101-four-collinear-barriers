@@ -1,0 +1,9 @@
+{
+  "certificate_id": "C01",
+  "payload": {
+    "transitivity_checks": 400
+  },
+  "sha256": "be7a98159ab82b01ed9655b141bd8a3c340eb0edf6ee010cb93c5b8a7b3ff228",
+  "summary": "Verified collinear_trans and permutation symmetries over 384 integer lattice quadruples.",
+  "title": "Exact Z^2 Determinant Collinearity Transitivity"
+}

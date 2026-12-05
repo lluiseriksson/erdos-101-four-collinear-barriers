@@ -1,0 +1,50 @@
+{
+  "certificate_id": "C09",
+  "payload": {
+    "subgrids": [
+      {
+        "L3": 6,
+        "L4": 15,
+        "is_no5": true,
+        "max_collinear": 4,
+        "n": 20,
+        "rule": "diag_main_x_eq_y"
+      },
+      {
+        "L3": 11,
+        "L4": 13,
+        "is_no5": true,
+        "max_collinear": 4,
+        "n": 20,
+        "rule": "affine_2x_c0"
+      },
+      {
+        "L3": 11,
+        "L4": 13,
+        "is_no5": true,
+        "max_collinear": 4,
+        "n": 20,
+        "rule": "affine_2x_c1"
+      },
+      {
+        "L3": 11,
+        "L4": 13,
+        "is_no5": true,
+        "max_collinear": 4,
+        "n": 20,
+        "rule": "affine_2x_c2"
+      },
+      {
+        "L3": 16,
+        "L4": 12,
+        "is_no5": true,
+        "max_collinear": 4,
+        "n": 20,
+        "rule": "affine_2x_c3"
+      }
+    ]
+  },
+  "sha256": "8494ccfc8cd21694979f9656cf6f2cce668ac20da162efbcc99aaf9b91a59fb2",
+  "summary": "Verified 5 algebraic transversal rules on 5x5 yielding n=20 configurations with 12..15 four-point lines and max_collinear=4.",
+  "title": "Modular Removal Subgrid Sweep on 5x5 Lattice"
+}

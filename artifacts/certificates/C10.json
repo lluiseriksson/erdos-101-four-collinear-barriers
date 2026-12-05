@@ -1,0 +1,42 @@
+{
+  "certificate_id": "C10",
+  "payload": {
+    "audits": [
+      {
+        "I": 20,
+        "I_sq": 400,
+        "L": 5,
+        "P": 10,
+        "config": "five_line_10",
+        "cs_rhs": 550
+      },
+      {
+        "I": 40,
+        "I_sq": 1600,
+        "L": 10,
+        "P": 16,
+        "config": "grid_4x4",
+        "cs_rhs": 2800
+      },
+      {
+        "I": 60,
+        "I_sq": 3600,
+        "L": 15,
+        "P": 20,
+        "config": "grid_5x5md",
+        "cs_rhs": 6600
+      },
+      {
+        "I": 304,
+        "I_sq": 92416,
+        "L": 76,
+        "P": 64,
+        "config": "proj_cube4_64",
+        "cs_rhs": 329536
+      }
+    ]
+  },
+  "sha256": "db07825a2daed35d7cf8cc8cbf44d163f24396cee7fd4ad19c0acc92224f8992",
+  "summary": "Verified exact Cauchy-Schwarz and KST C4-free incidence inequalities across all 4 certified configurations.",
+  "title": "Constructive Cauchy-Schwarz and C4-Free Incidence Audit"
+}

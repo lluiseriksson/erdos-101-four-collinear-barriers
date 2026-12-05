@@ -1,0 +1,42 @@
+{
+  "certificate_id": "C15",
+  "payload": {
+    "ordinary_line_checks": [
+      {
+        "config": "five_line_10",
+        "exceeds_n_half": true,
+        "four_lines": 5,
+        "n": 10,
+        "ordinary_2_lines": 15,
+        "three_lines": 0
+      },
+      {
+        "config": "grid_4x4",
+        "exceeds_n_half": true,
+        "four_lines": 10,
+        "n": 16,
+        "ordinary_2_lines": 48,
+        "three_lines": 4
+      },
+      {
+        "config": "grid_5x5md",
+        "exceeds_n_half": true,
+        "four_lines": 15,
+        "n": 20,
+        "ordinary_2_lines": 82,
+        "three_lines": 6
+      },
+      {
+        "config": "proj_cube4_64",
+        "exceeds_n_half": true,
+        "four_lines": 76,
+        "n": 64,
+        "ordinary_2_lines": 1344,
+        "three_lines": 72
+      }
+    ]
+  },
+  "sha256": "556046b0a4c6da28f58eed7056d13364cbcaf0562fea0280b4ff6ba4e670beac",
+  "summary": "Verified ordinary 2-point line counts strictly exceed n/2 on all Z^2 constructions.",
+  "title": "Ordinary Line Count Check Against Green-Tao Threshold"
+}

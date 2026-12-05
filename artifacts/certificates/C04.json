@@ -1,0 +1,55 @@
+{
+  "certificate_id": "C04",
+  "payload": {
+    "L2": 15,
+    "L3": 0,
+    "L4": 5,
+    "lcm_scale": 6,
+    "n": 10,
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        -6
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        18,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        -6,
+        12
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        6,
+        6
+      ]
+    ]
+  },
+  "sha256": "606ff9a6b297a30b1190b20e9cc355d233297d14dbf93e4813e91b9c79088a88",
+  "summary": "Exact integer-scaled 5-line configuration: 10 points, 5 four-point lines, 15 ordinary lines, 0 three-lines.",
+  "title": "Complete 5-Line Arrangement (n=10, L4=5)"
+}

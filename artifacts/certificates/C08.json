@@ -1,0 +1,11 @@
+{
+  "certificate_id": "C08",
+  "payload": {
+    "max_collinear_in_Z2": 2,
+    "point_count": 48,
+    "sphere_radius_sq": 14
+  },
+  "sha256": "2ab90375e2e2bd92bee9ce91daf45d063efeba73fa83a64bce3a0c4486f14461",
+  "summary": "Verified 48-point integer sphere projects faithfully to Z^2 with max_collinear=2 (zero 3-collinear triples).",
+  "title": "Strict Convexity of Projected Z^3 Sphere x^2+y^2+z^2=14"
+}

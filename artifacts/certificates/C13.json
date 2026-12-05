@@ -1,0 +1,66 @@
+{
+  "certificate_id": "C13",
+  "payload": {
+    "bundles": [
+      {
+        "config": "five_line_10",
+        "degree_histogram": {
+          "2": 10
+        },
+        "max_deg4": 2,
+        "mean_deg4": {
+          "den": 1,
+          "num": 2
+        },
+        "min_deg4": 2,
+        "n": 10
+      },
+      {
+        "config": "grid_4x4",
+        "degree_histogram": {
+          "2": 8,
+          "3": 8
+        },
+        "max_deg4": 3,
+        "mean_deg4": {
+          "den": 2,
+          "num": 5
+        },
+        "min_deg4": 2,
+        "n": 16
+      },
+      {
+        "config": "grid_5x5md",
+        "degree_histogram": {
+          "2": 4,
+          "3": 12,
+          "4": 4
+        },
+        "max_deg4": 4,
+        "mean_deg4": {
+          "den": 1,
+          "num": 3
+        },
+        "min_deg4": 2,
+        "n": 20
+      },
+      {
+        "config": "proj_cube4_64",
+        "degree_histogram": {
+          "4": 48,
+          "7": 16
+        },
+        "max_deg4": 7,
+        "mean_deg4": {
+          "den": 4,
+          "num": 19
+        },
+        "min_deg4": 4,
+        "n": 64
+      }
+    ]
+  },
+  "sha256": "efecc7c85a5ef39bedde6656b5aac3954ecde3ae762110482664b433c3de099a",
+  "summary": "Audited exact vertex 4-line ray degrees across certified Z^2 configurations.",
+  "title": "Vertex Four-Line Star Degree Bundles (Erdos101.R1.H1)"
+}

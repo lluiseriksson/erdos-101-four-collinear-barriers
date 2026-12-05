@@ -1,0 +1,13 @@
+{
+  "certificate_id": "C07",
+  "payload": {
+    "L2": 1344,
+    "L3": 72,
+    "L4": 76,
+    "max_collinear": 4,
+    "n": 64
+  },
+  "sha256": "cd860eee8561f647d0aae860d3f7d19a6757393c6848f8461a1312cf4526c63e",
+  "summary": "Faithfully projected 64-point cube {0,1,2,3}^3 into Z^2 preserving max_collinear=4 and yielding L4=76.",
+  "title": "3D Cube {0,1,2,3}^3 Faithful Z^2 Projection (n=64)"
+}

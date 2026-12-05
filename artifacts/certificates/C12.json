@@ -1,0 +1,75 @@
+{
+  "certificate_id": "C12",
+  "payload": {
+    "trajectory": [
+      {
+        "L4": 1,
+        "fraction_of_pair_ceiling": {
+          "den": 1,
+          "num": 1
+        },
+        "label": "n=4_single_line",
+        "lines_per_point": {
+          "den": 4,
+          "num": 1
+        },
+        "n": 4
+      },
+      {
+        "L4": 5,
+        "fraction_of_pair_ceiling": {
+          "den": 3,
+          "num": 2
+        },
+        "label": "five_line_10",
+        "lines_per_point": {
+          "den": 2,
+          "num": 1
+        },
+        "n": 10
+      },
+      {
+        "L4": 10,
+        "fraction_of_pair_ceiling": {
+          "den": 2,
+          "num": 1
+        },
+        "label": "grid_4x4_16",
+        "lines_per_point": {
+          "den": 8,
+          "num": 5
+        },
+        "n": 16
+      },
+      {
+        "L4": 15,
+        "fraction_of_pair_ceiling": {
+          "den": 19,
+          "num": 9
+        },
+        "label": "grid_5x5md_20",
+        "lines_per_point": {
+          "den": 4,
+          "num": 3
+        },
+        "n": 20
+      },
+      {
+        "L4": 76,
+        "fraction_of_pair_ceiling": {
+          "den": 84,
+          "num": 19
+        },
+        "label": "cube4_3d_proj_64",
+        "lines_per_point": {
+          "den": 16,
+          "num": 19
+        },
+        "n": 64
+      }
+    ]
+  },
+  "sha256": "dcd75dfa39bbc3b1b875a55876316571a359b50c2595c3fc8377eab6c32d9ad9",
+  "summary": "Tracked exact-Q ratio 12*L4 / (n*(n-1)) and L4/n from n=4 up to projected 64-point lattice.",
+  "title": "Exact Quadratic-Ceiling Occupancy Trajectory Across Dimensions"
+}
